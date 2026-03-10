@@ -1,0 +1,566 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Luane Flower Shop — Where Flowers Come Alive</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="petals-container" aria-hidden="true">
+    <div class="petal p1">🌸</div><div class="petal p2">🌺</div><div class="petal p3">🌼</div>
+    <div class="petal p4">🌸</div><div class="petal p5">🌹</div><div class="petal p6">🌸</div>
+    <div class="petal p7">🌺</div><div class="petal p8">🌼</div><div class="petal p9">🌸</div>
+    <div class="petal p10">🌹</div><div class="petal p11">🌸</div><div class="petal p12">🌺</div>
+  </div>
+
+  <header id="top">
+    <div class="header-inner">
+      <div class="logo">
+        <div class="logo-bloom">✿</div>
+        <div class="logo-text"><h1>Luane</h1><span data-en="Flower Shop" data-ka="ყვავილების მაღაზია">Flower Shop</span></div>
+      </div>
+      <nav>
+        <a href="#top"    data-en="Home"        data-ka="მთავარი">Home</a>
+        <a href="#catalog" data-en="Catalog"     data-ka="კატალოგი">Catalog</a>
+        <a href="#promise" data-en="Our Promise" data-ka="ჩვენი დაპირება">Our Promise</a>
+        <a href="#about"  data-en="About"        data-ka="ჩვენ შესახებ">About</a>
+        <a href="#contact" data-en="Contact"     data-ka="კონტაქტი">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="https://wolt.com" target="_blank" class="header-wolt">
+          <svg viewBox="0 0 30 30" class="w-icon"><rect width="30" height="30" rx="8" fill="white"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-family="Arial Black" font-weight="900" font-size="16" fill="#009DE0">W</text></svg>
+          <span data-en="Order on Wolt" data-ka="შეუკვეთე Wolt-ზე">Order on Wolt</span>
+        </a>
+        <button class="lang-toggle" onclick="toggleLang()" title="Switch Language">
+          <span class="lang-en">EN</span>
+          <span class="lang-sep">|</span>
+          <span class="lang-ka">KA</span>
+        </button>
+        <button class="cart-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-overlay"></div>
+    <img class="hero-bg-img" src="https://images.unsplash.com/photo-1490750967868-88df5691cc3b?auto=format&fit=crop&w=1600&q=90" alt=""/>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-en="✦ Handcrafted with Love ✦" data-ka="✦ სიყვარულით ნაკეთები ✦">✦ Handcrafted with Love ✦</p>
+        <h2 class="hero-title">
+          <span data-en="Where Every" data-ka="სადაც ყოველი">Where Every</span><br/>
+          <em data-en="Bloom" data-ka="ყვავილი">Bloom</em>
+          <span data-en=" Tells a" data-ka=" ყვება"> Tells a</span><br/>
+          <span data-en="Love Story" data-ka="სიყვარულის ამბავს">Love Story</span>
+        </h2>
+        <p class="hero-desc" data-en="From passionate hands to your heart — we craft living poetry from the world's most beautiful flowers." data-ka="ვნებიანი ხელებიდან თქვენს გულამდე — ჩვენ ვქმნით ცოცხალ პოეზიას სამყაროს ულამაზეს ყვავილებისგან.">From passionate hands to your heart — we craft living poetry from the world's most beautiful flowers.</p>
+        <div class="hero-cta">
+          <a href="#catalog" class="btn-hero" data-en="Explore Our Garden" data-ka="ისტუმრეთ ჩვენი ბაღი">Explore Our Garden</a>
+          <a href="#about" class="btn-ghost" data-en="Our Story" data-ka="ჩვენი ისტორია">Our Story</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item"><strong>500+</strong><span data-en="Happy Souls" data-ka="ბედნიერი კლიენტი">Happy Souls</span></div>
+          <div class="trust-divider"></div>
+          <div class="trust-item"><strong>50+</strong><span data-en="Varieties" data-ka="სახეობა">Varieties</span></div>
+          <div class="trust-divider"></div>
+          <div class="trust-item"><strong>5.0★</strong><span data-en="Rating" data-ka="შეფასება">Rating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card-float card-a">
+          <img src="https://images.unsplash.com/photo-1548460078-7b1fe2c0eb12?auto=format&fit=crop&w=300&h=200&q=85" alt="Roses"/>
+          <div class="hcard-label"><span data-en="Red Velvet Roses" data-ka="წითელი ვარდები">Red Velvet Roses</span><span>€24.99</span></div>
+        </div>
+        <div class="hero-card-float card-b">
+          <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?auto=format&fit=crop&w=300&h=200&q=85" alt="Tulips"/>
+          <div class="hcard-label"><span data-en="Pink Tulips" data-ka="ვარდისფერი ტიტები">Pink Tulips</span><span>€18.99</span></div>
+        </div>
+        <div class="hero-card-float card-c">
+          <img src="https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=300&h=200&q=85" alt="Sunflowers"/>
+          <div class="hcard-label"><span data-en="Sunflowers" data-ka="მზესუმზირები">Sunflowers</span><span>€14.99</span></div>
+        </div>
+        <div class="hero-fresh-badge"><span class="badge-ring">🌺</span><p><span data-en="Always" data-ka="ყოველთვის">Always</span><br/><strong data-en="Fresh" data-ka="სუფთა">Fresh</strong></p></div>
+      </div>
+    </div>
+    <div class="hero-wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fdf8f2"/></svg></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>🌹 Red Roses</span><span>✦</span><span>🌷 Tulips</span><span>✦</span>
+      <span>🌸 Peonies</span><span>✦</span><span>🌺 Orchids</span><span>✦</span>
+      <span>🌻 Sunflowers</span><span>✦</span><span>💐 Bouquets</span><span>✦</span>
+      <span>🌸 Cherry Blossom</span><span>✦</span><span>🌼 Daisies</span><span>✦</span>
+      <span>💜 Lavender</span><span>✦</span><span>🌿 Eucalyptus</span><span>✦</span>
+      <span>🌹 Red Roses</span><span>✦</span><span>🌷 Tulips</span><span>✦</span>
+      <span>🌸 Peonies</span><span>✦</span><span>🌺 Orchids</span><span>✦</span>
+      <span>🌻 Sunflowers</span><span>✦</span><span>💐 Bouquets</span><span>✦</span>
+      <span>🌼 Daisies</span><span>✦</span><span>💜 Lavender</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- WOLT RIBBON -->
+  <div class="wolt-ribbon">
+    <div class="wolt-ribbon-inner">
+      <p>🚀 <strong data-en="Fast delivery to your door!" data-ka="სწრაფი მიტანა თქვენს კართან!">Fast delivery to your door!</strong> <span data-en="Order through Wolt and your blooms arrive in minutes." data-ka="შეუკვეთეთ Wolt-ის გავლით და თქვენი ყვავილები მინუტებში ჩამოვა.">Order through Wolt and your blooms arrive in minutes.</span></p>
+      <a href="https://wolt.com" target="_blank" class="wolt-ribbon-btn">
+        <svg viewBox="0 0 36 36" class="wolt-sv"><rect width="36" height="36" rx="10" fill="white"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-family="Arial Black" font-weight="900" font-size="18" fill="#009DE0">W</text></svg>
+        <span data-en="Order on Wolt" data-ka="შეუკვეთე Wolt-ზე">Order on Wolt</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- CATEGORIES -->
+  <section class="categories">
+    <div class="section-intro center">
+      <span class="section-pill" data-en="Browse by Mood" data-ka="განწყობით დათვალიერება">Browse by Mood</span>
+      <h2 class="section-title"><span data-en="What Are You" data-ka="რას ზეიმობთ">What Are You</span><br/><span data-en="Celebrating?" data-ka="დღეს?">Celebrating?</span></h2>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card big">
+        <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=700&h=520&q=85" alt="Romance"/>
+        <div class="cat-overlay"><span data-en="Romance" data-ka="რომანტიკა">Romance</span><p data-en="Roses, Peonies &amp; Passion" data-ka="ვარდები, პეონები და ვნება">Roses, Peonies &amp; Passion</p></div>
+      </div>
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=500&h=250&q=85" alt="Birthdays"/>
+        <div class="cat-overlay"><span data-en="Birthdays" data-ka="დაბადების დღე">Birthdays</span><p data-en="Bright &amp; Joyful" data-ka="ნათელი და მხიარული">Bright &amp; Joyful</p></div>
+      </div>
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=500&h=250&q=85" alt="Sympathy"/>
+        <div class="cat-overlay"><span data-en="Sympathy" data-ka="თანაგრძნობა">Sympathy</span><p data-en="White &amp; Serene" data-ka="თეთრი და მშვიდი">White &amp; Serene</p></div>
+      </div>
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=500&h=250&q=85" alt="Weddings"/>
+        <div class="cat-overlay"><span data-en="Weddings" data-ka="ქორწინება">Weddings</span><p data-en="Grand Arrangements" data-ka="გრანდიოზული არეჟამენტები">Grand Arrangements</p></div>
+      </div>
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=500&h=250&q=85" alt="Just Because"/>
+        <div class="cat-overlay"><span data-en="Just Because" data-ka="უბრალოდ ასე">Just Because</span><p data-en="Everyday Blooms" data-ka="ყოველდღიური ყვავილები">Everyday Blooms</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOG -->
+  <section class="catalog" id="catalog">
+    <div class="catalog-top">
+      <div class="section-intro center">
+        <span class="section-pill" data-en="Our Collection" data-ka="ჩვენი კოლექცია">Our Collection</span>
+        <h2 class="section-title"><span data-en="The Garden" data-ka="ოცნების">The Garden</span><br/><span data-en="of Dreams" data-ka="ბაღი">of Dreams</span></h2>
+        <p class="section-sub" data-en="Every petal handpicked. Every arrangement crafted with devotion." data-ka="ყოველი ფურცელი ხელით შერჩეული. ყოველი კომპოზიცია გულით შექმნილი.">Every petal handpicked. Every arrangement crafted with devotion.</p>
+      </div>
+      <div class="search-area">
+        <div class="search-bar">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" data-en-placeholder="Search roses, tulips, peonies..." data-ka-placeholder="მოძებნეთ ვარდები, ტიტები, პეონები..." placeholder="Search roses, tulips, peonies..." />
+          <button class="search-btn" data-en="Search" data-ka="ძიება">Search</button>
+        </div>
+        <div class="filter-pills">
+          <button class="pill active" data-en="✦ All" data-ka="✦ ყველა">✦ All</button>
+          <button class="pill" data-en="🌹 Bouquets" data-ka="🌹 თაიგულები">🌹 Bouquets</button>
+          <button class="pill" data-en="🌷 Single Stems" data-ka="🌷 ერთეული">🌷 Single Stems</button>
+          <button class="pill" data-en="🌿 Seasonal" data-ka="🌿 სეზონური">🌿 Seasonal</button>
+          <button class="pill" data-en="🎁 Gifting" data-ka="🎁 საჩუქარი">🎁 Gifting</button>
+          <button class="pill" data-en="🌺 Exotic" data-ka="🌺 ეგზოტიური">🌺 Exotic</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="flower-grid">
+
+      <div class="flower-card featured-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1548460078-7b1fe2c0eb12?auto=format&fit=crop&w=600&h=400&q=85" alt="Red Roses"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <div class="card-badges"><span class="cbadge bestseller" data-en="★ Best Seller" data-ka="★ ბესტსელერი">★ Best Seller</span></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Bouquet" data-ka="თაიგული">Bouquet</span>
+          <h3 data-en="Red Velvet Roses" data-ka="წითელი ხავერდოვანი ვარდები">Red Velvet Roses</h3>
+          <p data-en="A dozen handpicked crimson roses, wrapped in silk ribbon — the language of love, spoken perfectly." data-ka="ათორმეტი ხელით შერჩეული ალისფერი ვარდი, აბრეშუმის ლენტით შეხვეული — სიყვარულის ენა, სრულყოფილად ნათქვამი.">A dozen handpicked crimson roses, wrapped in silk ribbon — the language of love, spoken perfectly.</p>
+          <div class="cfoot"><span class="price">€24.99</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=500&h=300&q=85" alt="Sunflowers"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Single Stems" data-ka="ერთეული">Single Stems</span>
+          <h3 data-en="Golden Sunflowers" data-ka="ოქროსფერი მზესუმზირები">Golden Sunflowers</h3>
+          <p data-en="Radiant sunflowers that carry the warmth of summer in every petal. Pure happiness, beautifully bundled." data-ka="მბრწყინავი მზესუმზირები, რომლებიც ზაფხულის სითბოს ატარებენ ყოველ ფურცელში. სუფთა ბედნიერება, ლამაზად შეკრული.">Radiant sunflowers that carry the warmth of summer in every petal. Pure happiness, beautifully bundled.</p>
+          <div class="cfoot"><span class="price">€14.99</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?auto=format&fit=crop&w=500&h=300&q=85" alt="Pink Tulips"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <div class="card-badges"><span class="cbadge new" data-en="✿ New Arrival" data-ka="✿ სიახლე">✿ New Arrival</span></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Seasonal" data-ka="სეზონური">Seasonal</span>
+          <h3 data-en="Pink Tulip Garden" data-ka="ვარდისფერი ტიტების ბაღი">Pink Tulip Garden</h3>
+          <p data-en="Soft blush tulips fresh from spring fields — they whisper of new beginnings and gentle joy." data-ka="ნაზი ტიტები გაზაფხულის მინდვრებიდან — ისინი 囁ჩურჩულებენ ახალი დასაწყისებისა და მსუბუქი სიხარულის შესახებ.">Soft blush tulips fresh from spring fields — they whisper of new beginnings and gentle joy.</p>
+          <div class="cfoot"><span class="price">€18.99</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?auto=format&fit=crop&w=500&h=300&q=85" alt="White Lilies"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Gifting" data-ka="საჩუქარი">Gifting</span>
+          <h3 data-en="White Elegance Lilies" data-ka="თეთრი ელეგანტური შროშანები">White Elegance Lilies</h3>
+          <p data-en="Pristine white lilies — graceful, timeless, filled with the quiet beauty of pure emotion." data-ka="სუფთა თეთრი შროშანები — მადლიანი, უდევნელი, სუფთა ემოციის მდუმარე სილამაზით სავსე.">Pristine white lilies — graceful, timeless, filled with the quiet beauty of pure emotion.</p>
+          <div class="cfoot"><span class="price">€22.00</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1612178537253-bccd437b730e?auto=format&fit=crop&w=500&h=300&q=85" alt="Orchids"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <div class="card-badges"><span class="cbadge exotic" data-en="◈ Exotic" data-ka="◈ ეგზოტიური">◈ Exotic</span></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Exotic" data-ka="ეგზოტიური">Exotic</span>
+          <h3 data-en="Violet Orchid Dream" data-ka="იისფერი ორქიდეის სიზმარი">Violet Orchid Dream</h3>
+          <p data-en="Rare, ethereal orchids from far-off places — a gift so extraordinary, words fall short." data-ka="იშვიათი, ეთერული ორქიდეები შორეული ადგილებიდან — ისეთი განსაკუთრებული საჩუქარი, სიტყვები ვერ გამოხატავს.">Rare, ethereal orchids from far-off places — a gift so extraordinary, words fall short.</p>
+          <div class="cfoot"><span class="price">€34.99</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1490750967868-88df5691cc3b?auto=format&fit=crop&w=500&h=300&q=85" alt="Peonies"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Bouquet" data-ka="თაიგული">Bouquet</span>
+          <h3 data-en="Blush Peonies Cloud" data-ka="ნაზი პეონების ღრუბელი">Blush Peonies Cloud</h3>
+          <p data-en="Lush, dreamy peonies in the softest blush — like holding a cloud of romance in your hands." data-ka="ხშირი, სიზმრივი პეონები ყველაზე ნაზ ვარდისფერ ელფერში — თითქოს ხელში რომანტიკის ღრუბელი გიჭირავს.">Lush, dreamy peonies in the softest blush — like holding a cloud of romance in your hands.</p>
+          <div class="cfoot"><span class="price">€29.99</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1499578124509-1611b77778c8?auto=format&fit=crop&w=500&h=300&q=85" alt="Lavender"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <div class="card-badges"><span class="cbadge sale" data-en="🏷 Sale" data-ka="🏷 ფასდაკლება">🏷 Sale</span></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Seasonal" data-ka="სეზონური">Seasonal</span>
+          <h3 data-en="Lavender Serenity" data-ka="ლავანდის სიმშვიდე">Lavender Serenity</h3>
+          <p data-en="Dried Provençal lavender — fills any room with calm and memories of fields under a summer sun." data-ka="გამხმარი პროვანსული ლავანდა — ავსებს ნებისმიერ ოთახს სიმშვიდით და ზაფხულის მდელოების მოგონებებით.">Dried Provençal lavender — fills any room with calm and memories of fields under a summer sun.</p>
+          <div class="cfoot"><div class="cprice-group"><span class="price">€12.99</span><span class="old-price">€17.99</span></div><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?auto=format&fit=crop&w=500&h=300&q=85" alt="Daisies"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Single Stems" data-ka="ერთეული">Single Stems</span>
+          <h3 data-en="Wild Daisy Meadow" data-ka="გარეული გვირილების მდელო">Wild Daisy Meadow</h3>
+          <p data-en="Free-spirited daisies with the soul of an open meadow — sweet, simple, purely beautiful." data-ka="თავისუფალი სულის გვირილები ღია მდელოს სულით — ნაზი, მარტივი, წმინდად ლამაზი.">Free-spirited daisies with the soul of an open meadow — sweet, simple, purely beautiful.</p>
+          <div class="cfoot"><span class="price">€11.99</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1508193638397-1c4234db14d8?auto=format&fit=crop&w=500&h=300&q=85" alt="Ranunculus"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <div class="card-badges"><span class="cbadge new" data-en="✿ New" data-ka="✿ სიახლე">✿ New</span></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Bouquet" data-ka="თაიგული">Bouquet</span>
+          <h3 data-en="Coral Ranunculus" data-ka="კოლგა ბეგქონჯები">Coral Ranunculus</h3>
+          <p data-en="Layers upon layers of delicate petals in coral and peach — a masterpiece sculpted by nature." data-ka="ფენა-ფენა ნაზი ფურცლები მარჯნისა და ატმის ფერში — ბუნების მიერ გამოქანდაკებული შედევრი.">Layers upon layers of delicate petals in coral and peach — a masterpiece sculpted by nature.</p>
+          <div class="cfoot"><span class="price">€27.99</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=500&h=300&q=85" alt="Hydrangea"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Bouquet" data-ka="თაიგული">Bouquet</span>
+          <h3 data-en="Blue Hydrangea Globe" data-ka="ლურჯი ჰორტენზიის გლობუსი">Blue Hydrangea Globe</h3>
+          <p data-en="Voluminous blue hydrangeas that transform any space into a serene, garden-like sanctuary." data-ka="მოცულობითი ლურჯი ჰორტენზიები, რომლებიც ნებისმიერ სივრცეს მდუმარე, ბაღის მსგავს სამოთხედ გარდაქმნიან.">Voluminous blue hydrangeas that transform any space into a serene, garden-like sanctuary.</p>
+          <div class="cfoot"><span class="price">€26.99</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=500&h=300&q=85" alt="Anemone"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <div class="card-badges"><span class="cbadge exotic" data-en="◈ Exotic" data-ka="◈ ეგზოტიური">◈ Exotic</span></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Exotic" data-ka="ეგზოტიური">Exotic</span>
+          <h3 data-en="Black Eye Anemone" data-ka="შავ-თვალა ანემონი">Black Eye Anemone</h3>
+          <p data-en="Dramatic black-centred anemones with velvet petals — bold, mysterious, breathtakingly unique." data-ka="დრამატული შავ-ცენტრიანი ანემონები ხავერდოვანი ფურცლებით — გამბედავი, საიდუმლო, შესაბამისად უნიკალური.">Dramatic black-centred anemones with velvet petals — bold, mysterious, breathtakingly unique.</p>
+          <div class="cfoot"><span class="price">€31.99</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="flower-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=500&h=300&q=85" alt="Signature Mix"/>
+          <div class="card-overlay"><button class="quick-add" data-en="+ Add to Cart" data-ka="+ კალათაში">+ Add to Cart</button></div>
+          <div class="card-badges"><span class="cbadge bestseller" data-en="★ Signature" data-ka="★ ავტორსკი">★ Signature</span></div>
+          <button class="wish-btn">♡</button>
+        </div>
+        <div class="card-info">
+          <span class="ccat" data-en="Bouquet" data-ka="თაიგული">Bouquet</span>
+          <h3 data-en="Luane Signature Mix" data-ka="ლუანეს ავტორული მიქსი">Luane Signature Mix</h3>
+          <p data-en="Our florist's personal masterpiece — a surprise seasonal mix chosen with full passion every day." data-ka="ჩვენი ფლორისტის პირადი შედევრი — სასიურპრიზო სეზონური მიქსი, ყოველდღე სრული ვნებით შერჩეული.">Our florist's personal masterpiece — a surprise seasonal mix chosen with full passion every day.</p>
+          <div class="cfoot"><span class="price">€39.99</span><button class="cadd-btn" data-en="Add to Cart" data-ka="კალათაში">Add to Cart</button></div>
+        </div>
+      </div>
+
+    </div>
+    <div class="load-wrap"><button class="load-btn" data-en="Discover More Flowers ↓" data-ka="კიდევ მეტი ყვავილი ↓">Discover More Flowers ↓</button></div>
+  </section>
+
+  <!-- PROMISE -->
+  <section class="promise" id="promise">
+    <div class="promise-bg-deco" aria-hidden="true">🌸🌺🌼🌸🌺🌼🌸🌺🌼🌸🌺🌼</div>
+    <div class="promise-inner">
+      <div class="section-intro center">
+        <span class="section-pill light" data-en="Our Values" data-ka="ჩვენი ღირებულებები">Our Values</span>
+        <h2 class="section-title light"><span data-en="A Promise" data-ka="დაპირება">A Promise</span><br/><span data-en="from Our Heart" data-ka="ჩვენი გულიდან">from Our Heart</span></h2>
+      </div>
+      <div class="promise-grid">
+        <div class="promise-card">
+          <div class="promise-icon">🌱</div>
+          <h3 data-en="Sustainably Sourced" data-ka="მდგრადად მოწოდებული">Sustainably Sourced</h3>
+          <p data-en="We partner with local growers who share our love for the Earth. Every flower is ethically grown, always." data-ka="ვთანამშრომლობთ ადგილობრივ მებაჭვეებთან, ვინც გიყვარს დედამიწა. ყოველი ყვავილი ეთიკურად იზრდება.">We partner with local growers who share our love for the Earth. Every flower is ethically grown, always.</p>
+        </div>
+        <div class="promise-card">
+          <div class="promise-icon">✂️</div>
+          <h3 data-en="Cut Fresh Daily" data-ka="ყოველდღე ახლად მოჭრილი">Cut Fresh Daily</h3>
+          <p data-en="Our flowers are cut each morning. We never keep yesterday's blooms. What you receive is alive and bursting with fragrance." data-ka="ჩვენი ყვავილები ყოველ დილას იჭრება. გუშინდელ ყვავილებს არ ვინახავთ. თქვენ მიღებულ ყვავილი ცოცხალი და სურნელოვანია.">Our flowers are cut each morning. We never keep yesterday's blooms. What you receive is alive and bursting with fragrance.</p>
+        </div>
+        <div class="promise-card">
+          <div class="promise-icon">🎀</div>
+          <h3 data-en="Wrapped with Care" data-ka="სიფრთხილით შეფუთული">Wrapped with Care</h3>
+          <p data-en="Each arrangement is hand-wrapped with premium silk ribbon — like a gift that hides a poem inside." data-ka="ყოველი კომპოზიცია ხელით ეხვევა პრემიუმ აბრეშუმის ლენტით — თითქოს საჩუქარი პოეზიას მალავს შიგნით.">Each arrangement is hand-wrapped with premium silk ribbon — like a gift that hides a poem inside.</p>
+        </div>
+        <div class="promise-card">
+          <div class="promise-icon">💌</div>
+          <h3 data-en="Delivered with Love" data-ka="სიყვარულით მიტანილი">Delivered with Love</h3>
+          <p data-en="Every order includes a handwritten note from our team. Because flowers say what words sometimes cannot." data-ka="ყოველ შეკვეთაში ჩვენი გუნდის ხელნაწერი ბარათია. რადგან ყვავილები ამბობენ იმას, რასაც სიტყვები ვერ ახერხებს.">Every order includes a handwritten note from our team. Because flowers say what words sometimes cannot.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-intro center">
+      <span class="section-pill" data-en="Stories from Hearts" data-ka="გულებიდან მოთხრობილი">Stories from Hearts</span>
+      <h2 class="section-title"><span data-en="What Our Customers" data-ka="რას ამბობენ ჩვენი">What Our Customers</span><br/><span data-en="Are Saying" data-ka="კლიენტები">Are Saying</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p data-en="&quot;I ordered a bouquet for my wife's birthday and she cried — in the most beautiful way. Luane turned flowers into a poem I couldn't have written myself.&quot;" data-ka="&quot;შევუკვეთე ცოლს თაიგული დაბადების დღისთვის და მან ატირდა — ყველაზე ლამაზი გზით. ლუანემ ყვავილები ისეთ ლექსად აქცია, რომელიც მე თვითონ ვერ დავწერდი.&quot;">"I ordered a bouquet for my wife's birthday and she cried — in the most beautiful way. Luane turned flowers into a poem I couldn't have written myself."</p>
+        <div class="testi-author"><div class="testi-avatar">S</div><div><strong>Sofia M.</strong><span>Tbilisi</span></div></div>
+      </div>
+      <div class="testi-card featured-testi">
+        <div class="big-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p data-en="&quot;The Wolt delivery was incredibly fast and the flowers arrived absolutely perfect — not a single petal out of place. Luane is our family's go-to for every occasion.&quot;" data-ka="&quot;Wolt-ის მიტანა საოცრად სწრაფი იყო და ყვავილები სრულყოფილად ჩამოვიდა — ერთი ფურცელიც კი ადგილიდან არ გადასულა. ლუანე ჩვენი ოჯახის ნომერ პირველი არჩევანია ყოველი ღონისძიებისთვის.&quot;">"The Wolt delivery was incredibly fast and the flowers arrived absolutely perfect — not a single petal out of place. Luane is our family's go-to for every occasion."</p>
+        <div class="testi-author"><div class="testi-avatar">N</div><div><strong>Nino K.</strong><span>Tbilisi</span></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p data-en="&quot;Their peonies are something out of a dream. I've never seen flowers so lush and full of life. Luane truly puts their whole heart into every arrangement.&quot;" data-ka="&quot;მათი პეონები სიზმრიდანაა. ასეთი ხშირი და სიცოცხლით სავსე ყვავილები არასდროს მინახავს. ლუანე ნამდვილად სულს დებს ყოველ კომპოზიციაში.&quot;">"Their peonies are something out of a dream. I've never seen flowers so lush and full of life. Luane truly puts their whole heart into every arrangement."</p>
+        <div class="testi-author"><div class="testi-avatar">A</div><div><strong>Ana L.</strong><span>Tbilisi</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-deco" aria-hidden="true">🌸</div>
+    <div class="about-inner">
+      <div class="about-images">
+        <div class="about-img-main"><img src="https://images.unsplash.com/photo-1591886960571-74d43a9d4166?auto=format&fit=crop&w=700&h=500&q=85" alt="Florist at work"/></div>
+        <div class="about-img-small"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=400&h=400&q=85" alt="Fresh flowers"/></div>
+        <div class="about-img-stat"><strong>10+</strong><span data-en="Years of Passion" data-ka="წელი ვნებით">Years of Passion</span></div>
+      </div>
+      <div class="about-text">
+        <span class="section-pill" data-en="Our Story" data-ka="ჩვენი ისტორია">Our Story</span>
+        <h2 class="section-title left"><span data-en="Grown from" data-ka="აღმოცენებული">Grown from</span><br/><span data-en="Pure " data-ka="სუფთა ">Pure </span><em data-en="Passion" data-ka="ვნებიდან">Passion</em></h2>
+        <p class="about-big" data-en="Luane Flower Shop didn't start as a business — it started as a feeling. A love affair with petals, fragrance, and the indescribable power a flower holds when it reaches the right hands." data-ka="ლუანეს ყვავილების მაღაზია ბიზნესად არ დაიწყო — ის გრძნობად დაიწყო. სიყვარული ფურცლების, სურნელის და ყვავილის ის გამოუთქმელი ძალა, როცა ის სწორ ხელებში ხვდება.">Luane Flower Shop didn't start as a business — it started as a feeling. A love affair with petals, fragrance, and the indescribable power a flower holds when it reaches the right hands.</p>
+        <p data-en="Our founder Luane began arranging flowers at age 16, gifting neighbors and strangers alike. What was once a neighborhood hobby blossomed into Tbilisi's most beloved flower destination." data-ka="ჩვენი დამფუძნებელი ლუანე 16 წლის ასაკში დაიწყო ყვავილების განლაგება, სამეზობლოსა და უცხოებისთვის ჩუქება. ეს ერთხელ სამეზობლო ჰობი გადაიქცა თბილისის ყველაზე საყვარელ ყვავილების ადგილად.">Our founder Luane began arranging flowers at age 16, gifting neighbors and strangers alike. What was once a neighborhood hobby blossomed into Tbilisi's most beloved flower destination.</p>
+        <p data-en="We believe flowers are emotional messengers. Every time someone receives our delivery, they aren't just getting flowers — they're getting a piece of someone's heart." data-ka="ჩვენ გვჯერა, რომ ყვავილები ემოციური გზავნილებია. ყოველ ჯერზე, როცა ვინმე ჩვენს მიტანას იღებს, ის მხოლოდ ყვავილებს არ იღებს — ის ვიღაცის გულის ნაჭერს იღებს.">We believe flowers are emotional messengers. Every time someone receives our delivery, they aren't just getting flowers — they're getting a piece of someone's heart.</p>
+        <div class="about-signature">— Luane ✦</div>
+        <div class="about-stats">
+          <div class="astat"><div class="astat-num">500+</div><div class="astat-label" data-en="Happy Customers" data-ka="ბედნიერი კლიენტი">Happy Customers</div></div>
+          <div class="astat"><div class="astat-num">50+</div><div class="astat-label" data-en="Varieties" data-ka="სახეობა">Varieties</div></div>
+          <div class="astat"><div class="astat-num">5.0★</div><div class="astat-label" data-en="Rating" data-ka="შეფასება">Rating</div></div>
+          <div class="astat"><div class="astat-num" data-en="Daily" data-ka="ყოველდღ.">Daily</div><div class="astat-label" data-en="Fresh Cuts" data-ka="სუფთა ყვავილი">Fresh Cuts</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WOLT CTA -->
+  <section class="wolt-cta">
+    <div class="wolt-cta-flowers" aria-hidden="true">
+      <span class="wcf wf1">🌸</span><span class="wcf wf2">🌺</span><span class="wcf wf3">🌹</span>
+      <span class="wcf wf4">🌼</span><span class="wcf wf5">🌷</span>
+    </div>
+    <div class="wolt-cta-inner">
+      <div class="wolt-text">
+        <span class="section-pill light" data-en="Speedy Delivery" data-ka="სწრაფი მიტანა">Speedy Delivery</span>
+        <h2><span data-en="Your Flowers," data-ka="თქვენი ყვავილები,">Your Flowers,</span><br/><span data-en="At Your Door" data-ka="თქვენს კართან">At Your Door</span><br/><em data-en="Right Now" data-ka="ახლავე">Right Now</em></h2>
+        <p data-en="Don't wait for the perfect moment. Order on Wolt and your fresh blooms will arrive before the moment even begins." data-ka="ნუ დაელოდებით სრულყოფილ მომენტს. შეუკვეთეთ Wolt-ზე და თქვენი სუფთა ყვავილები ჩამოვა მანამ, სანამ მომენტი კი დაიწყება.">Don't wait for the perfect moment. Order on Wolt and your fresh blooms will arrive before the moment even begins.</p>
+        <div class="wolt-perks">
+          <div class="perk"><span>⚡</span><div><strong data-en="30-Min Delivery" data-ka="30-წუთიანი მიტანა">30-Min Delivery</strong><p data-en="Lightning fast, always fresh" data-ka="მეხის სისწრაფით, ყოველთვის სუფთა">Lightning fast, always fresh</p></div></div>
+          <div class="perk"><span>📦</span><div><strong data-en="Premium Packaging" data-ka="პრემიუმ შეფუთვა">Premium Packaging</strong><p data-en="Arrives flawless, every time" data-ka="უნაკლოდ ჩამოდის, ყოველ ჯერზე">Arrives flawless, every time</p></div></div>
+          <div class="perk"><span>🌸</span><div><strong data-en="Never Wilted" data-ka="არასოდეს ჭკნება">Never Wilted</strong><p data-en="We cut only for your order" data-ka="ვჭრით მხოლოდ თქვენი შეკვეთისთვის">We cut only for your order</p></div></div>
+        </div>
+      </div>
+      <div class="wolt-action">
+        <div class="wolt-phone-mockup">
+          <div class="wolt-phone-screen">
+            <img src="https://images.unsplash.com/photo-1548460078-7b1fe2c0eb12?auto=format&fit=crop&w=300&h=220&q=85" alt="Roses delivery"/>
+            <div class="wolt-phone-overlay">
+              <div class="wolt-order-card">
+                <div class="woc-top">
+                  <svg viewBox="0 0 36 36" width="36"><rect width="36" height="36" rx="10" fill="#009DE0"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-family="Arial Black" font-weight="900" font-size="18" fill="white">W</text></svg>
+                  <div><p style="font-size:11px;font-weight:700;color:#1a1a1a;" data-en="Order placed!" data-ka="შეკვეთა განთავსდა!">Order placed!</p><p style="font-size:10px;color:#666;" data-en="Red Velvet Roses" data-ka="წითელი ვარდები">Red Velvet Roses</p></div>
+                </div>
+                <div class="woc-bar"><div class="woc-progress"></div></div>
+                <p style="font-size:10px;color:#009DE0;font-weight:700;text-align:center;" data-en="⚡ On the way — 18 min" data-ka="⚡ გზაში — 18 წთ">⚡ On the way — 18 min</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="https://wolt.com" target="_blank" class="wolt-mega-btn">
+          <svg viewBox="0 0 46 46" class="wolt-mega-icon"><rect width="46" height="46" rx="13" fill="white"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-family="Arial Black" font-weight="900" font-size="24" fill="#009DE0">W</text></svg>
+          <div><span data-en="Order on" data-ka="შეუკვეთე">Order on</span><strong data-en="Wolt" data-ka="Wolt-ზე">Wolt</strong></div>
+        </a>
+        <p class="wolt-sub-note" data-en="Available 7 days a week · 9AM–10PM" data-ka="კვირის 7 დღე ხელმისაწვდომი · 9:00–22:00">Available 7 days a week · 9AM–10PM</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-flower-row" aria-hidden="true">🌸 🌺 🌹 🌷 🌼 🌸 🌺 🌹 🌷 🌼 🌸 🌺 🌹 🌷 🌼 🌸 🌺 🌹 🌷 🌼</div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-bloom">✿</div>
+          <div><h3>Luane</h3><span data-en="Flower Shop" data-ka="ყვავილების მაღაზია">Flower Shop</span></div>
+        </div>
+        <p data-en="Born from a deep love for nature's most beautiful language — we bring that love to your door, one bloom at a time." data-ka="დაბადებული ბუნების ყველაზე ლამაზი ენის ღრმა სიყვარულიდან — ჩვენ ამ სიყვარულს თქვენს კართან მივაქვართ, ერთი ყვავილი ერთდროულად.">Born from a deep love for nature's most beautiful language — we bring that love to your door, one bloom at a time.</p>
+        <div class="footer-social">
+          <a href="#" class="fsoc">Instagram</a>
+          <a href="#" class="fsoc">Facebook</a>
+          <a href="#" class="fsoc">TikTok</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 data-en="Explore" data-ka="შეისწავლეთ">Explore</h4>
+        <a href="#top"     data-en="Home"         data-ka="მთავარი">Home</a>
+        <a href="#catalog" data-en="Our Catalog"  data-ka="ჩვენი კატალოგი">Our Catalog</a>
+        <a href="#about"   data-en="Our Story"    data-ka="ჩვენი ისტორია">Our Story</a>
+        <a href="#promise" data-en="Our Promise"  data-ka="ჩვენი დაპირება">Our Promise</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-en="We Specialize In" data-ka="ჩვენი სპეციალობა">We Specialize In</h4>
+        <a href="#" data-en="Wedding Flowers"       data-ka="საქორწინო ყვავილები">Wedding Flowers</a>
+        <a href="#" data-en="Corporate Events"      data-ka="კორპორატიული ღონისძიებები">Corporate Events</a>
+        <a href="#" data-en="Flower Subscriptions"  data-ka="ყვავილების გამოწერა">Flower Subscriptions</a>
+        <a href="#" data-en="Custom Arrangements"   data-ka="ინდივიდუალური კომპოზიციები">Custom Arrangements</a>
+        <a href="#" data-en="Sympathy Flowers"      data-ka="თანაგრძნობის ყვავილები">Sympathy Flowers</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-en="Find Us" data-ka="გვიპოვეთ">Find Us</h4>
+        <p class="fcontact">📍 <span data-en="12 Rose Street, Tbilisi" data-ka="ვარდის ქ. 12, თბილისი">12 Rose Street, Tbilisi</span></p>
+        <p class="fcontact">📞 +555 55 55 55</p>
+        <p class="fcontact">✉️ hello@luaneflowers.com</p>
+        <p class="fcontact">🕐 <span data-en="Mon–Sat: 9AM – 8PM" data-ka="ორშ–შაბ: 9:00 – 20:00">Mon–Sat: 9AM – 8PM</span></p>
+        <a href="https://wolt.com" target="_blank" class="footer-wolt-btn">
+          <svg viewBox="0 0 28 28" width="22"><rect width="28" height="28" rx="8" fill="#009DE0"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-family="Arial Black" font-weight="900" font-size="15" fill="white">W</text></svg>
+          <span data-en="Order on Wolt" data-ka="შეუკვეთე Wolt-ზე">Order on Wolt</span>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-en="© 2026 Luane Flower Shop · All Rights Reserved · Made with 🌸 and an ocean of passion" data-ka="© 2026 ლუანეს ყვავილების მაღაზია · ყველა უფლება დაცულია · შექმნილია 🌸 და ვნების ოკეანით">© 2026 Luane Flower Shop · All Rights Reserved · Made with 🌸 and an ocean of passion</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleLang() {
+      const html = document.documentElement;
+      const current = html.getAttribute('data-lang');
+      const next = current === 'en' ? 'ka' : 'en';
+      html.setAttribute('data-lang', next);
+
+      // Swap all [data-en] / [data-ka] text nodes
+      document.querySelectorAll('[data-en]').forEach(el => {
+        const val = el.getAttribute('data-' + next);
+        if (val !== null) el.textContent = val;
+      });
+
+      // Swap placeholder on inputs
+      document.querySelectorAll('[data-en-placeholder]').forEach(el => {
+        el.placeholder = el.getAttribute('data-' + next + '-placeholder') || el.placeholder;
+      });
+
+      // Update lang toggle highlight
+      document.querySelector('.lang-en').style.fontWeight = next === 'en' ? '800' : '400';
+      document.querySelector('.lang-en').style.color = next === 'en' ? 'var(--rose)' : 'inherit';
+      document.querySelector('.lang-ka').style.fontWeight = next === 'ka' ? '800' : '400';
+      document.querySelector('.lang-ka').style.color = next === 'ka' ? 'var(--rose)' : 'inherit';
+    }
+
+    // Filter pills visual toggle
+    document.querySelectorAll('.pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
